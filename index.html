@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Don'EL Mageni — Software Engineer & App Developer">
+  <title>donelmageni@portfolio:~$</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="shell" role="main">
+
+    <!-- title bar — the three dots that make it look like a mac app -->
+    <div id="bar" aria-label="Terminal title bar">
+      <div class="dot r" aria-hidden="true"></div>
+      <div class="dot y" aria-hidden="true"></div>
+      <div class="dot g" aria-hidden="true"></div>
+      <span id="bar-title">donelmageni@portfolio — bash</span>
+    </div>
+
+    <!-- where the words live -->
+    <div id="out"
+      role="log"
+      aria-live="polite"
+      aria-label="Terminal output"
+      tabindex="-1">
+    </div>
+
+    <!-- where you type. the arena. -->
+    <div id="row">
+      <div id="ps" aria-hidden="true">
+        <span class="u">donelmageni</span><span class="at">@</span><span
+        class="h">portfolio</span><span class="at">:</span><span
+        class="p">~</span><span class="at">$&nbsp;</span>
+      </div>
+      <input
+        id="inp"
+        type="text"
+        autocomplete="off"
+        autocorrect="off"
+        autocapitalize="off"
+        spellcheck="false"
+        aria-label="Terminal command input. Type help for available commands."
+      />
+      <div id="cur" aria-hidden="true"></div>
+    </div>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
